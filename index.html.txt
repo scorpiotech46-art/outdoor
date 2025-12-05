@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OutDoor Advertising</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f7f7f7;
+        }
+
+        /* Header Section */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1509228468518-180dd4864904') center/cover no-repeat;
+            height: 380px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: white;
+            text-shadow: 0px 3px 6px rgba(0,0,0,0.5);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin: 0;
+        }
+        .hero h3 {
+            font-size: 22px;
+            margin-top: 10px;
+        }
+
+        /* About Section */
+        .about {
+            background: white;
+            padding: 50px 20px;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .about h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        .about p {
+            font-size: 20px;
+            color: #444;
+            max-width: 700px;
+            margin: auto;
+            line-height: 1.6;
+        }
+
+        .manager {
+            margin-top: 25px;
+            font-size: 22px;
+            font-weight: bold;
+            color: #111;
+        }
+
+        .role {
+            font-size: 18px;
+            color: #555;
+        }
+
+        /* Services Section */
+        .section {
+            padding: 50px 20px;
+            text-align: center;
+            background: white;
+            margin-top: 20px;
+        }
+
+        .section h2 {
+            font-size: 35px;
+            margin-bottom: 20px;
+            color: #222;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .service-box {
+            padding: 25px;
+            border-radius: 8px;
+            background: #efefef;
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        /* Contact Box */
+        .contact {
+            background: #222;
+            color: white;
+            padding: 40px;
+        }
+
+        .contact h2 {
+            font-size: 32px;
+        }
+
+        /* Footer */
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 20px;
+        }
+
+        /* WhatsApp Floating Button */
+        .whatsapp-btn {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 999;
+            background: #25D366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 34px;
+            text-decoration: none;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .whatsapp-btn:hover {
+            background: #20b558;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>OutDoor Advertising</h1>
+        <h3>Billboards • Banners • Flex Printing • LED Sign Boards</h3>
+    </div>
+
+    <!-- ABOUT US -->
+    <div class="about">
+        <h2>About Us</h2>
+        <p>
+            OutDoor Advertising provides premium billboard, signage, and outdoor marketing solutions. 
+            Our goal is to help businesses grow with impactful advertising that attracts customers and 
+            builds strong brand visibility in targeted locations.
+        </p>
+
+        <div class="manager">Muhammad Esa Khan</div>
+        <div class="role">Assistant Manager</div>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="section">
+        <h2>Our Services</h2>
+
+        <div class="services">
+            <div class="service-box">? Billboard Advertising</div>
+            <div class="service-box">? Flex & Banner Printing</div>
+            <div class="service-box">? LED Sign Boards</div>
+            <div class="service-box">? Shop & Front Signage</div>
+            <div class="service-box">? Vehicle Branding</div>
+            <div class="service-box">? Marketing Installation Services</div>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="contact">
+        <h2>Contact Us</h2>
+        <p style="font-size:20px;">
+            ?? Phone: 0335-8630507 <br>
+            ?? Email: outdoor_ads1@yahoo.com <br>
+            ?? Office #4 , A Block Street #3, AbdullahPur, Faisalabad
+        </p>
+    </div>
+
+    <footer>
+        © 2025 OutDoor Advertising — All Rights Reserved
+    </footer>
+
+    <!-- WHATSAPP BUTTON -->
+    <a class="whatsapp-btn"
+       href="https://wa.me/923358630507?text=Hello%20OutDoor%20Advertising%2C%20I%20need%20details%20about%20your%20services."
+       target="_blank">
+        ?
+    </a>
+
+</body>
+</html>
